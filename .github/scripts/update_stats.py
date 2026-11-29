@@ -47,6 +47,19 @@ for pattern, repl in subs:
     new, count = re.subn(pattern, repl, new)
     if count == 0:
         sys.exit(f"pattern not found in README: {pattern}")
+
+# Featured mods: <!--v:Mod Name-->1.2.3<!--/v--> takes the version from modinfo.json.
+versions = {m["name"]: m["version"] for m in json.load(open(os.path.join(src, "modinfo.json"), encoding="utf-8-sig"))["mods"]}
+
+
+def featured(match):
+    name = match.group(1)
+    if name not in versions:
+        sys.exit(f"featured mod not in modinfo.json: {name}")
+    return f"<!--v:{name}-->{versions[name]}<!--/v-->"
+
+
+new = re.sub(r"<!--v:(.+?)-->[^<]*<!--/v-->", featured, new)
 if new != text:
     open(readme, "w", encoding="utf-8", newline="\n").write(new)
 print(f"{mods} mods, {comma(entries)} entries, {comma(recipes)} recipes; README {'updated' if new != text else 'unchanged'}")
