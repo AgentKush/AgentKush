@@ -4,7 +4,7 @@
 <!-- Typing Animation - Icarus Terminal Style (numbers kept current by .github/workflows/mod-stats.yml) -->
 <p align="center">
   <a href="https://github.com/AgentKush/Icarus-mods">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=2EA043&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=200&lines=%3E+DROPSHIP+TERMINAL+ONLINE...;%3E+57+MODS+DEPLOYED+TO+ICARUS;%3E+42%2C387+DATA+ENTRIES+MODIFIED;%3E+19%2C256+CRAFTING+RECIPES+ENGINEERED" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=2EA043&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=200&lines=%3E+DROPSHIP+TERMINAL+ONLINE...;%3E+56+MODS+DEPLOYED+TO+ICARUS;%3E+44%2C230+DATA+ENTRIES+MODIFIED;%3E+20%2C058+CRAFTING+RECIPES+ENGINEERED" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,17 +19,17 @@
 <table align="center">
 <tr>
 <td align="center" width="200">
-<h2><!--mods-->57<!--/mods--></h2>
+<h2><!--mods-->56<!--/mods--></h2>
 <b>🎮 Mods Deployed</b><br/>
 <sub>Free, on GitHub</sub>
 </td>
 <td align="center" width="200">
-<h2><!--entries-->42,387<!--/entries--></h2>
+<h2><!--entries-->44,230<!--/entries--></h2>
 <b>🗃️ Data Entries</b><br/>
 <sub>Across the game's data tables</sub>
 </td>
 <td align="center" width="200">
-<h2><!--recipes-->19,256<!--/recipes--></h2>
+<h2><!--recipes-->20,058<!--/recipes--></h2>
 <b>⚒️ Crafting Recipes</b><br/>
 <sub>Engineered & balanced</sub>
 </td>
@@ -57,9 +57,9 @@ const AgentKush = {
     role: "Icarus Modder & Tool Builder",
 
     field_stats: {
-        mods_deployed:         57,
-        data_entries_modified: "42,387",
-        crafting_recipes:      "19,256",
+        mods_deployed:         56,
+        data_entries_modified: "44,230",
+        crafting_recipes:      "20,058",
         status:                "ACTIVE — Continuously Deploying"
     },
 
@@ -88,7 +88,7 @@ const AgentKush = {
 </td>
 <td width="300" valign="top">
 <p align="center"><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Turret_Variants"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/icons/Turret_Variants.png" width="72" alt="Turret Variants" /></a></p>
-<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Turret_Variants">Turret Variants</a></b> <code>v<!--v:Turret Variants-->3.7.4<!--/v--></code></p>
+<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Turret_Variants">Turret Variants</a></b> <code>v<!--v:Turret Variants-->3.7.5<!--/v--></code></p>
 <sub>15 automated turrets with their own firing patterns, from crossbow to minigun, sniper and a biofuel flamethrower. Each takes all the ammo of its weapon type.</sub>
 </td>
 <td width="300" valign="top">
@@ -110,13 +110,13 @@ const AgentKush = {
 </td>
 <td width="300" valign="top">
 <p align="center"><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Workshop_Recyclers"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png" width="72" alt="Workshop Recyclers" /></a></p>
-<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Workshop_Recyclers">Workshop Recyclers</a></b> <code>v<!--v:Workshop Recyclers-->5.9.1<!--/v--></code></p>
+<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Workshop_Recyclers">Workshop Recyclers</a></b> <code>v<!--v:Workshop Recyclers-->5.10<!--/v--></code></p>
 <sub>Two recycling machines and an Incinerator: 5,312 recipes, and every item in the game can be broken down or destroyed.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><a href="https://agentkush.github.io/Icarus-mods/"><b>➜ Browse all <!--mods-->57<!--/mods--> mods</b></a></p>
+<p align="center"><a href="https://agentkush.github.io/Icarus-mods/"><b>➜ Browse all <!--mods-->56<!--/mods--> mods</b></a></p>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
