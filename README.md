@@ -4,7 +4,7 @@
 <!-- Typing Animation - Icarus Terminal Style (numbers kept current by .github/workflows/mod-stats.yml) -->
 <p align="center">
   <a href="https://github.com/AgentKush/Icarus-mods">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=2EA043&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=200&lines=%3E+DROPSHIP+TERMINAL+ONLINE...;%3E+56+MODS+DEPLOYED+TO+ICARUS;%3E+44%2C230+DATA+ENTRIES+MODIFIED;%3E+20%2C058+CRAFTING+RECIPES+ENGINEERED" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=2EA043&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=200&lines=%3E+DROPSHIP+TERMINAL+ONLINE...;%3E+57+MODS+DEPLOYED+TO+ICARUS;%3E+44%2C279+DATA+ENTRIES+MODIFIED;%3E+20%2C092+CRAFTING+RECIPES+ENGINEERED" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,17 +19,17 @@
 <table align="center">
 <tr>
 <td align="center" width="200">
-<h2><!--mods-->56<!--/mods--></h2>
+<h2><!--mods-->57<!--/mods--></h2>
 <b>🎮 Mods Deployed</b><br/>
 <sub>Free, on GitHub</sub>
 </td>
 <td align="center" width="200">
-<h2><!--entries-->44,230<!--/entries--></h2>
+<h2><!--entries-->44,279<!--/entries--></h2>
 <b>🗃️ Data Entries</b><br/>
 <sub>Across the game's data tables</sub>
 </td>
 <td align="center" width="200">
-<h2><!--recipes-->20,058<!--/recipes--></h2>
+<h2><!--recipes-->20,092<!--/recipes--></h2>
 <b>⚒️ Crafting Recipes</b><br/>
 <sub>Engineered & balanced</sub>
 </td>
@@ -57,9 +57,9 @@ const AgentKush = {
     role: "Icarus Modder & Tool Builder",
 
     field_stats: {
-        mods_deployed:         56,
-        data_entries_modified: "44,230",
-        crafting_recipes:      "20,058",
+        mods_deployed:         57,
+        data_entries_modified: "44,279",
+        crafting_recipes:      "20,092",
         status:                "ACTIVE — Continuously Deploying"
     },
 
@@ -116,7 +116,7 @@ const AgentKush = {
 </tr>
 </table>
 
-<p align="center"><a href="https://agentkush.github.io/Icarus-mods/"><b>➜ Browse all <!--mods-->56<!--/mods--> mods</b></a></p>
+<p align="center"><a href="https://agentkush.github.io/Icarus-mods/"><b>➜ Browse all <!--mods-->57<!--/mods--> mods</b></a></p>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
