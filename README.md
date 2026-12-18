@@ -110,7 +110,7 @@ const AgentKush = {
 </td>
 <td width="300" valign="top">
 <p align="center"><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Workshop_Recyclers"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png" width="72" alt="Workshop Recyclers" /></a></p>
-<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Workshop_Recyclers">Workshop Recyclers</a></b> <code>v<!--v:Workshop Recyclers-->5.11<!--/v--></code></p>
+<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Workshop_Recyclers">Workshop Recyclers</a></b> <code>v<!--v:Workshop Recyclers-->5.11.2<!--/v--></code></p>
 <sub>Two recycling machines and an Incinerator: 5,312 recipes, and every item in the game can be broken down or destroyed.</sub>
 </td>
 </tr>
