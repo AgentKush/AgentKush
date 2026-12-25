@@ -4,7 +4,7 @@
 <!-- Typing Animation - Icarus Terminal Style (numbers kept current by .github/workflows/mod-stats.yml) -->
 <p align="center">
   <a href="https://github.com/AgentKush/Icarus-mods">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=2EA043&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=200&lines=%3E+DROPSHIP+TERMINAL+ONLINE...;%3E+59+MODS+DEPLOYED+TO+ICARUS;%3E+47%2C741+DATA+ENTRIES+MODIFIED;%3E+22%2C154+CRAFTING+RECIPES+ENGINEERED" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=800&color=2EA043&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=200&lines=%3E+DROPSHIP+TERMINAL+ONLINE...;%3E+59+MODS+DEPLOYED+TO+ICARUS;%3E+47%2C801+DATA+ENTRIES+MODIFIED;%3E+22%2C196+CRAFTING+RECIPES+ENGINEERED" alt="Typing SVG" />
   </a>
 </p>
 
@@ -24,12 +24,12 @@
 <sub>Free, on GitHub</sub>
 </td>
 <td align="center" width="200">
-<h2><!--entries-->47,741<!--/entries--></h2>
+<h2><!--entries-->47,801<!--/entries--></h2>
 <b>🗃️ Data Entries</b><br/>
 <sub>Across the game's data tables</sub>
 </td>
 <td align="center" width="200">
-<h2><!--recipes-->22,154<!--/recipes--></h2>
+<h2><!--recipes-->22,196<!--/recipes--></h2>
 <b>⚒️ Crafting Recipes</b><br/>
 <sub>Engineered & balanced</sub>
 </td>
@@ -58,8 +58,8 @@ const AgentKush = {
 
     field_stats: {
         mods_deployed:         59,
-        data_entries_modified: "47,741",
-        crafting_recipes:      "22,154",
+        data_entries_modified: "47,801",
+        crafting_recipes:      "22,196",
         status:                "ACTIVE — Continuously Deploying"
     },
 
@@ -93,7 +93,7 @@ const AgentKush = {
 </td>
 <td width="300" valign="top">
 <p align="center"><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Agents_Hidden_Things"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/icons/Agents_Hidden_Things.png" width="72" alt="Agent's Hidden Things" /></a></p>
-<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Agents_Hidden_Things">Agent's Hidden Things</a></b> <code>v<!--v:Agent's Hidden Things-->1.1<!--/v--></code></p>
+<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Agents_Hidden_Things">Agent's Hidden Things</a></b> <code>v<!--v:Agent's Hidden Things-->1.1.1<!--/v--></code></p>
 <sub>57 items the game never released, in one Workshop tab.</sub>
 </td>
 </tr>
@@ -110,7 +110,7 @@ const AgentKush = {
 </td>
 <td width="300" valign="top">
 <p align="center"><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Workshop_Recyclers"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png" width="72" alt="Workshop Recyclers" /></a></p>
-<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Workshop_Recyclers">Workshop Recyclers</a></b> <code>v<!--v:Workshop Recyclers-->5.11.2<!--/v--></code></p>
+<p align="center"><b><a href="https://github.com/AgentKush/Icarus-mods/tree/main/Workshop_Recyclers">Workshop Recyclers</a></b> <code>v<!--v:Workshop Recyclers-->5.11.4<!--/v--></code></p>
 <sub>Two recycling machines and an Incinerator: 5,312 recipes, and every item in the game can be broken down or destroyed.</sub>
 </td>
 </tr>
